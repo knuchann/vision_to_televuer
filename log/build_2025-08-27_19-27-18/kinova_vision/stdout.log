@@ -1,0 +1,83 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found camera_calibration_parsers: 3.1.12 (/opt/ros/humble/share/camera_calibration_parsers/cmake)
+-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found camera_info_manager: 3.1.12 (/opt/ros/humble/share/camera_info_manager/cmake)
+-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+-- Found image_transport: 3.1.12 (/opt/ros/humble/share/image_transport/cmake)
+-- Found rclcpp_components: 16.0.14 (/opt/ros/humble/share/rclcpp_components/cmake)
+-- Found tf2: 0.25.16 (/opt/ros/humble/share/tf2/cmake)
+-- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)
+-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+-- Checking for modules 'gstreamer-1.0;gstreamer-app-1.0'
+--   Found gstreamer-1.0, version 1.20.3
+--   Found gstreamer-app-1.0, version 1.20.1
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/icatheon/colcon_ws/build/kinova_vision
+[ 25%] [32mBuilding CXX object CMakeFiles/kinova_vision.dir/src/vision.cpp.o[0m
+[ 50%] [32m[1mLinking CXX shared library libkinova_vision.so[0m
+[ 50%] Built target kinova_vision
+[ 75%] [32mBuilding CXX object CMakeFiles/kinova_vision_node.dir/src/vision_node.cpp.o[0m
+[100%] [32m[1mLinking CXX executable kinova_vision_node[0m
+[100%] Built target kinova_vision_node
+-- Install configuration: ""
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/lib/libkinova_vision.so
+-- Set runtime path of "/home/icatheon/colcon_ws/install/kinova_vision/lib/libkinova_vision.so" to ""
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/lib/kinova_vision/kinova_vision_node
+-- Set runtime path of "/home/icatheon/colcon_ws/install/kinova_vision/lib/kinova_vision/kinova_vision_node" to ""
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/launch
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/launch/kinova_vision.launch.py
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/launch/camera_streams.rviz
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/launch/calibration
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/launch/calibration/default_color_calib_640x480.ini
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/launch/calibration/default_color_calib_320x240.ini
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/launch/calibration/default_depth_calib_480x270.ini
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/launch/calibration/default_depth_calib_424x240.ini
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/launch/calibration/default_color_calib_1920x1080.ini
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/launch/calibration/default_color_calib_1280x720.ini
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/environment/library_path.sh
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/environment/library_path.dsv
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/ament_index/resource_index/package_run_dependencies/kinova_vision
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/ament_index/resource_index/parent_prefix_path/kinova_vision
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/environment/ament_prefix_path.sh
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/environment/ament_prefix_path.dsv
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/environment/path.sh
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/environment/path.dsv
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/local_setup.bash
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/local_setup.sh
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/local_setup.zsh
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/local_setup.dsv
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/package.dsv
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/ament_index/resource_index/packages/kinova_vision
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/cmake/kinova_visionConfig.cmake
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/cmake/kinova_visionConfig-version.cmake
+-- Installing: /home/icatheon/colcon_ws/install/kinova_vision/share/kinova_vision/package.xml

@@ -1,0 +1,2 @@
+[console_scripts]
+vision_to_televuer = vision_to_televuer.vision_to_televuer:main

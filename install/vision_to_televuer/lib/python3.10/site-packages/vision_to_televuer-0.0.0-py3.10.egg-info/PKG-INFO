@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: vision-to-televuer
+Version: 0.0.0
+Summary: ROS2 to TeleVuer bridge for Kinova camera streaming via ZeroMQ
+Maintainer: icatheon
+Maintainer-email: chaeeun@knu.ac.kr
+License: MIT

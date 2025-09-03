@@ -1,0 +1,23 @@
+running egg_info
+writing ../../build/vision_to_televuer/vision_to_televuer.egg-info/PKG-INFO
+writing dependency_links to ../../build/vision_to_televuer/vision_to_televuer.egg-info/dependency_links.txt
+writing entry points to ../../build/vision_to_televuer/vision_to_televuer.egg-info/entry_points.txt
+writing requirements to ../../build/vision_to_televuer/vision_to_televuer.egg-info/requires.txt
+writing top-level names to ../../build/vision_to_televuer/vision_to_televuer.egg-info/top_level.txt
+reading manifest file '../../build/vision_to_televuer/vision_to_televuer.egg-info/SOURCES.txt'
+writing manifest file '../../build/vision_to_televuer/vision_to_televuer.egg-info/SOURCES.txt'
+running build
+running build_py
+copying vision_to_televuer/vision_to_televuer.py -> /home/icatheon/colcon_ws/build/vision_to_televuer/build/lib/vision_to_televuer
+running install
+running install_lib
+copying /home/icatheon/colcon_ws/build/vision_to_televuer/build/lib/vision_to_televuer/vision_to_televuer.py -> /home/icatheon/colcon_ws/install/vision_to_televuer/lib/python3.10/site-packages/vision_to_televuer
+byte-compiling /home/icatheon/colcon_ws/install/vision_to_televuer/lib/python3.10/site-packages/vision_to_televuer/vision_to_televuer.py to vision_to_televuer.cpython-310.pyc
+running install_data
+copying package.xml -> /home/icatheon/colcon_ws/install/vision_to_televuer/share/vision_to_televuer
+running install_egg_info
+removing '/home/icatheon/colcon_ws/install/vision_to_televuer/lib/python3.10/site-packages/vision_to_televuer-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/vision_to_televuer/vision_to_televuer.egg-info to /home/icatheon/colcon_ws/install/vision_to_televuer/lib/python3.10/site-packages/vision_to_televuer-0.0.0-py3.10.egg-info
+running install_scripts
+Installing vision_to_televuer script to /home/icatheon/colcon_ws/install/vision_to_televuer/lib/vision_to_televuer
+writing list of installed files to '/home/icatheon/colcon_ws/build/vision_to_televuer/install.log'

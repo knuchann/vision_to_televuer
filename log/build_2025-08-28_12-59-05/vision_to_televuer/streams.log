@@ -1,0 +1,26 @@
+[1.090s] Invoking command in '/home/icatheon/colcon_ws/src/vision_to_televuer': PYTHONPATH=/home/icatheon/colcon_ws/build/vision_to_televuer/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/icatheon/colcon_ws/install/vision_to_televuer/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_to_televuer build --build-base /home/icatheon/colcon_ws/build/vision_to_televuer/build install --record /home/icatheon/colcon_ws/build/vision_to_televuer/install.log --single-version-externally-managed install_data
+[1.560s] running egg_info
+[1.575s] writing ../../build/vision_to_televuer/vision_to_televuer.egg-info/PKG-INFO
+[1.575s] writing dependency_links to ../../build/vision_to_televuer/vision_to_televuer.egg-info/dependency_links.txt
+[1.575s] writing entry points to ../../build/vision_to_televuer/vision_to_televuer.egg-info/entry_points.txt
+[1.575s] writing requirements to ../../build/vision_to_televuer/vision_to_televuer.egg-info/requires.txt
+[1.576s] writing top-level names to ../../build/vision_to_televuer/vision_to_televuer.egg-info/top_level.txt
+[1.643s] [2;36m[08/28/25 12:59:07][0m[2;36m [0m[1;31mERROR   [0m listing git files failed - pretending     ]8;id=27404;file:///home/icatheon/.local/lib/python3.10/site-packages/setuptools_scm/_file_finders/git.py\[2mgit.py[0m]8;;\[2m:[0m]8;id=895300;file:///home/icatheon/.local/lib/python3.10/site-packages/setuptools_scm/_file_finders/git.py#26\[2m26[0m]8;;\
+[1.643s] [2;36m                    [0m         there aren't any                          [2m         [0m
+[1.739s] reading manifest file '../../build/vision_to_televuer/vision_to_televuer.egg-info/SOURCES.txt'
+[1.739s] writing manifest file '../../build/vision_to_televuer/vision_to_televuer.egg-info/SOURCES.txt'
+[1.739s] running build
+[1.740s] running build_py
+[1.740s] copying vision_to_televuer/vision_to_televuer.py -> /home/icatheon/colcon_ws/build/vision_to_televuer/build/lib/vision_to_televuer
+[1.740s] running install
+[1.745s] running install_lib
+[1.759s] copying /home/icatheon/colcon_ws/build/vision_to_televuer/build/lib/vision_to_televuer/vision_to_televuer.py -> /home/icatheon/colcon_ws/install/vision_to_televuer/lib/python3.10/site-packages/vision_to_televuer
+[1.760s] byte-compiling /home/icatheon/colcon_ws/install/vision_to_televuer/lib/python3.10/site-packages/vision_to_televuer/vision_to_televuer.py to vision_to_televuer.cpython-310.pyc
+[1.760s] running install_data
+[1.760s] running install_egg_info
+[1.775s] removing '/home/icatheon/colcon_ws/install/vision_to_televuer/lib/python3.10/site-packages/vision_to_televuer-0.0.0-py3.10.egg-info' (and everything under it)
+[1.775s] Copying ../../build/vision_to_televuer/vision_to_televuer.egg-info to /home/icatheon/colcon_ws/install/vision_to_televuer/lib/python3.10/site-packages/vision_to_televuer-0.0.0-py3.10.egg-info
+[1.776s] running install_scripts
+[1.834s] Installing vision_to_televuer script to /home/icatheon/colcon_ws/install/vision_to_televuer/lib/vision_to_televuer
+[1.834s] writing list of installed files to '/home/icatheon/colcon_ws/build/vision_to_televuer/install.log'
+[1.873s] Invoked command in '/home/icatheon/colcon_ws/src/vision_to_televuer' returned '0': PYTHONPATH=/home/icatheon/colcon_ws/build/vision_to_televuer/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/icatheon/colcon_ws/install/vision_to_televuer/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vision_to_televuer build --build-base /home/icatheon/colcon_ws/build/vision_to_televuer/build install --record /home/icatheon/colcon_ws/build/vision_to_televuer/install.log --single-version-externally-managed install_data
